@@ -6,9 +6,10 @@ Front-end contribution forms:
 
 Backend contribution form:
 
-* ?
-* ?
-* ?
+* New membership with priceset
+* Membership renewal with priceset
+* New membership without priceset
+* Membership renewal without priceset
 
 Front-end event forms:
 
@@ -21,5 +22,10 @@ Backend event forms:
 * ?
 * ?
 * ?
+
+Backend operations:
+
+* Edit a contribution
+* Refund a contribution
 
 Invoicing?
