@@ -1,8 +1,21 @@
-Front-end Main form:
+### Base configuration
+
+* We have a Tax Account with a tax rate of 99%
+* `biz.jmaconsulting.cdntaxcalculator/civicrm_constants.local.php` sets a 5% tax for Quebec
+
+### Front-end Main form
+
+* [x] Tax is 5%
 
 ![](https://www.bidon.ca/files/tmp/cdntax/priceset-mixed-items-01.jpg)
 
-Confirmation page:
+### Confirmation page
+
+* [x] Tax is 5%
+* [x] Fee is 195.50 + 9.78 = 235.28
 
 ![](https://www.bidon.ca/files/tmp/cdntax/priceset-mixed-items-02.jpg)
 
+### Thank you page
+
+![](https://www.bidon.ca/files/tmp/cdntax/priceset-mixed-items-03.jpg)
