@@ -18,6 +18,6 @@
 
 ### Contribution email receipt
 
-* [x] Verify the tax amount, tax rate, total amount.
+* [x] Verify the tax amount, tax rate, total amount.
 
 ![](https://www.bidon.ca/files/tmp/cdntax/membership-no-priceset-3.jpg)
