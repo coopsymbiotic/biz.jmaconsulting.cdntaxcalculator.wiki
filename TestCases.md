@@ -28,4 +28,6 @@ Backend operations:
 * Edit a contribution
 * Refund a contribution
 
-Invoicing?
+Invoicing
+
+* [Membership invoice](membership-invoice)
