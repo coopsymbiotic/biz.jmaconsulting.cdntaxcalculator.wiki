@@ -7,10 +7,17 @@
 
 * Send a confirmation receipt email (so that we can later double-check the email).
 * [x] Verify the total amount and tax amount displayed.
-* [x] View the resulting contribution (Contact -> Contribution/Payments -> View contribution), to ensure that the total tax amount and total contribution amount are OK.
 
 ![](https://www.bidon.ca/files/tmp/cdntax/membership-no-priceset.jpg)
 
-View contribution:
+### View contribution
+
+* [x] View the resulting contribution (Contact -> Contribution/Payments -> View contribution), to ensure that the total tax amount and total contribution amount are OK.
 
 ![](https://www.bidon.ca/files/tmp/cdntax/membership-no-priceset-2.jpg)
+
+### Contribution email receipt
+
+* [x] Verify the tax amount, tax rate, total amount.
+
+![](https://www.bidon.ca/files/tmp/cdntax/membership-no-priceset-3.jpg)
