@@ -1,6 +1,6 @@
 Front-end contribution/membership forms:
 
-* [PriceSet with one taxable membership item](priceset-one-taxable-item) - todo
+* [PriceSet with one taxable membership item](priceset-one-taxable-item) - todo - for [CRM-21656](https://issues.civicrm.org/jira/browse/CRM-21656)
 * [PriceSet with one taxable and one non-taxable item](priceset-mixed-items)
 
 Backend contribution/membership forms:
