@@ -25,7 +25,7 @@ Backend event forms:
 
 Backend operations:
 
-* Edit a contribution
+* Edit a contribution - FAILS: it will recalculate taxes incorrectly.
 * Refund a contribution
 
 Invoicing
