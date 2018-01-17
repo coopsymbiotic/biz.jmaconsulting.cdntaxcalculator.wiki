@@ -24,7 +24,7 @@ Backend event forms:
 
 Backend operations:
 
-* Edit a contribution - FAILS: it will recalculate taxes incorrectly.
+* Edit a contribution - FAILS: it will recalculate taxes incorrectly. ([issue #2](https://github.com/coopsymbiotic/biz.jmaconsulting.cdntaxcalculator/issues/2))
 * Refund a contribution
 
 Invoicing
