@@ -1,6 +1,6 @@
 ### Base configuration
 
-* We have a Tax Account with a tax rate of 99%
+* Tax Account with a tax rate of 99%
 * `biz.jmaconsulting.cdntaxcalculator/civicrm_constants.local.php` sets a 5% tax for Quebec
 
 ### Front-end Main form
