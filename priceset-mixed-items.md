@@ -31,8 +31,17 @@
 
 * [x] Tax is 5%
 * [x] Fee is 195.50 + 9.78 = 235.28
-* [ ] TODO: "GST QC 1234.." is shown, because my contact record lives in Quebec
 * [x] The line-item tax amounts match with the total taxes line.
+* [ ] TODO: "GST QC 1234.." is shown, because my contact record lives in Quebec
 * [ ] TODO: The "Tax Rate" normally shown in the line-item is wrong. It will show 99%. For now, we are removing it from the Message Template. We also rename "Tax Rate" to just "Tax".
+
+![](https://www.bidon.ca/files/tmp/cdntax/priceset-mixed-items-04.jpg)
+
+### View Contribution from the backend
+
+* [x] Tax is 5%
+* [x] Fee is 195.50 + 9.78 = 235.28
+* [x] The Tax Rate in the line-items is 5%
+* [x] The tax amounts match: sum(lineItems), Total Tax Amount (under the lineitems), and the Total Sales Tax Amount (above the Net Amount).
 
 ![](https://www.bidon.ca/files/tmp/cdntax/priceset-mixed-items-04.jpg)
