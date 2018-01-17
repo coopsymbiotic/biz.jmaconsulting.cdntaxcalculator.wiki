@@ -43,5 +43,6 @@
 * [x] Fee is 195.50 + 9.78 = 235.28
 * [x] The Tax Rate in the line-items is 5%
 * [x] The tax amounts match: sum(lineItems), Total Tax Amount (under the lineitems), and the Total Sales Tax Amount (above the Net Amount).
+* [x] NB: the Net Amount includes taxes (but not payment processor fees). This is odd, but CiviCRM has always been that way since taxes were added.
 
 ![](https://www.bidon.ca/files/tmp/cdntax/priceset-mixed-items-04.jpg)
