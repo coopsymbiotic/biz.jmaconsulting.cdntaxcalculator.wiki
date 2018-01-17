@@ -13,6 +13,8 @@
 
 * [x] Tax is 5%
 * [x] Fee is 195.50 + 9.78 = 235.28
+* [x] "GST QC 1234.." is shown, because my contact record lives in Quebec
+* [x] The line-item tax amounts match with the total taxes line.
 
 ![](https://www.bidon.ca/files/tmp/cdntax/priceset-mixed-items-02.jpg)
 
